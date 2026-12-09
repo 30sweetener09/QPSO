@@ -1,0 +1,92 @@
+```gitignore
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+.qpso_env/
+.qpso_venv/
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# macOS / Windows
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# IDEs and editors
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==============================
+# Compiled C / C++ artifacts
+# ==============================
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.so
+*.dll
+*.exe
+
+# ==============================
+# Build directories
+# ==============================
+build/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# ==============================
+# Experiment outputs
+# ==============================
+experiments/results/*
+experiments/analysis/*
+experiments/logs/*
+experiments/checkpoints/*
+
+# Preserve directory placeholders
+!experiments/results/.gitkeep
+!experiments/analysis/.gitkeep
+!experiments/logs/.gitkeep
+!experiments/checkpoints/.gitkeep
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.log
