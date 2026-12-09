@@ -5,6 +5,9 @@ from algorithms.base import Algorithm
 from algorithms.pso import PSO
 from algorithms.de import DE
 from algorithms.qpso import QPSO
+from algorithms.clpso import CLPSO
+from algorithms.dms_pso import DMSPSO
+from algorithms.gwo import GWO
 
 
 class AlgorithmRegistry:
@@ -84,3 +87,6 @@ class AlgorithmRegistry:
 AlgorithmRegistry.register(algorithm_class=PSO)
 AlgorithmRegistry.register(algorithm_class=DE)
 AlgorithmRegistry.register(algorithm_class=QPSO)
+AlgorithmRegistry.register(algorithm_class=CLPSO)
+AlgorithmRegistry.register(algorithm_class=DMSPSO)
+AlgorithmRegistry.register(algorithm_class=GWO)
