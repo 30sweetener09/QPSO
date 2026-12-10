@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+results_debug/
+*.json.tmp
+logs/
+third_party/cec2017/cec17.dll
+third_party/cec2017/libcec17.so
+third_party/cec2017/cec17_patched.cpp
+third_party/cec2022/cec22.dll
+third_party/cec2022/libcec22.so
+third_party/cec2022/cec22_patched.cpp

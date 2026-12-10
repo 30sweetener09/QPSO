@@ -1,0 +1,12 @@
+# Exact versions so every team member runs identical code (Python >= 3.11).
+# Keep this file ASCII-only: pip on Windows reads it with the cp1252 encoding.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+matplotlib==3.11.2
+# mealpy 3.0.3 would downgrade numpy to 1.26, so stay on 3.0.2.
+mealpy==3.0.2
+cma==4.6.0
+pytest==9.2.0
+# The CEC function definitions come from opfunu: never change this version silently.
+opfunu==1.0.4
