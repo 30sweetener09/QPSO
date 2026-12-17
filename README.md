@@ -256,10 +256,10 @@ reproducibility, and unintended shared state.
 ## 8. Testing
 
 ``` bash
-pytest tests/algorithms/ -v
-pytest tests/benchmarks/ -v
-pytest tests/evaluation/ -v
-pytest
+python -m pytest tests/algorithms/ -v
+python -m pytest tests/benchmarks/ -v
+python -m pytest tests/evaluation/ -v
+python -m pytest
 ```
 
 Before a full experiment, run a small smoke test and verify that the
