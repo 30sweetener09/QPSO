@@ -8,6 +8,11 @@ from algorithms.qpso import QPSO
 from algorithms.clpso import CLPSO
 from algorithms.dms_pso import DMSPSO
 from algorithms.gwo import GWO
+from algorithms.dm_qpso import DMQPSO
+from algorithms.ga_qpso import GAQPSO
+from algorithms.lshade import LSHADE
+from algorithms.shade import SHADE
+from algorithms.scqpso import SCQPSO
 
 
 class AlgorithmRegistry:
@@ -90,3 +95,8 @@ AlgorithmRegistry.register(algorithm_class=QPSO)
 AlgorithmRegistry.register(algorithm_class=CLPSO)
 AlgorithmRegistry.register(algorithm_class=DMSPSO)
 AlgorithmRegistry.register(algorithm_class=GWO)
+AlgorithmRegistry.register(algorithm_class=DMQPSO)
+AlgorithmRegistry.register(algorithm_class=GAQPSO)
+AlgorithmRegistry.register(algorithm_class=LSHADE)
+AlgorithmRegistry.register(algorithm_class=SHADE)
+AlgorithmRegistry.register(algorithm_class=SCQPSO)

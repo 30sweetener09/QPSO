@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from algorithms.pso import PSO
+from algorithms.registry import AlgorithmRegistry
 from benchmarks.cec2017 import CEC2017Benchmark
 from benchmarks.cec2022 import CEC2022Benchmark
 from evaluation.config import (
@@ -32,7 +32,8 @@ def parse_args():
 
     parser.add_argument(
         "--algorithm",
-        choices=["PSO"],
+        type=str.upper,
+        choices=AlgorithmRegistry.names(),
         default="PSO",
     )
     parser.add_argument(
@@ -89,18 +90,15 @@ def parse_args():
 
 
 def build_algorithm_factory(args):
+    config = {}
     if args.algorithm == "PSO":
-        def factory():
-            return PSO(
-                population_size=args.population_size,
-                inertia_weight=args.inertia_weight,
-                cognitive_coefficient=args.cognitive_coefficient,
-                social_coefficient=args.social_coefficient,
-            )
-
-        return factory
-
-    raise ValueError(f"Unsupported algorithm: {args.algorithm}")
+        config = dict(
+            population_size=args.population_size,
+            inertia_weight=args.inertia_weight,
+            cognitive_coefficient=args.cognitive_coefficient,
+            social_coefficient=args.social_coefficient,
+        )
+    return lambda: AlgorithmRegistry.create(args.algorithm, **config)
 
 
 def build_experiment_config(args, base_config):

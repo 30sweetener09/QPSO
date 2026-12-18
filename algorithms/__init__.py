@@ -7,6 +7,11 @@ from algorithms.qpso import QPSO
 from algorithms.clpso import CLPSO
 from algorithms.dms_pso import DMSPSO
 from algorithms.gwo import GWO
+from algorithms.dm_qpso import DMQPSO
+from algorithms.ga_qpso import GAQPSO
+from algorithms.lshade import LSHADE
+from algorithms.shade import SHADE
+from algorithms.scqpso import SCQPSO
 
 __all__ = [
     "Algorithm",
@@ -17,4 +22,9 @@ __all__ = [
     "CLPSO",
     "DMSPSO",
     "GWO",
+    "DMQPSO",
+    "GAQPSO",
+    "LSHADE",
+    "SHADE",
+    "SCQPSO",
 ]

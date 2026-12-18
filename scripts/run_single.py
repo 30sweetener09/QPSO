@@ -1,7 +1,7 @@
 
 import argparse
 
-from algorithms.pso import PSO
+from algorithms.registry import AlgorithmRegistry
 from benchmarks.cec2017 import CEC2017Benchmark
 from benchmarks.cec2022 import CEC2022Benchmark
 from evaluation.config import CEC2017_CONFIG, CEC2022_CONFIG
@@ -19,7 +19,8 @@ def build_algorithm(args):
     """Create an algorithm instance from CLI arguments."""
 
     if args.algorithm.lower() == "pso":
-        return PSO(
+        return AlgorithmRegistry.create(
+            "PSO",
             population_size=args.population_size,
             inertia_weight=args.inertia_weight,
             cognitive_coefficient=args.cognitive_coefficient,
